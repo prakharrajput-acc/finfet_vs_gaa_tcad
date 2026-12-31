@@ -1,0 +1,8 @@
+DOE: VtLin_mV 99.7
+DOE: VtSat_mV 81.2
+DOE: DIBL_mV_V 28.5
+DOE: SSlin 65.6
+DOE: SSsat 65.4
+DOE: Ioff_nA 5.9186
+DOE: Ion_uA 789.4
+DOE: IonStack_uA 181.39
